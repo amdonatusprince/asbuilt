@@ -3,10 +3,6 @@
   <img src="public/brand/asbuilt-logo.svg" alt="Asbuilt" height="40">
 </picture>
 
-# Asbuilt
-
-**AI that earns the right to act.**
-
 Asbuilt is an AI execution layer for energy, defense and other mission-critical industries. It watches how a company's teams handle customer requests, learns the routine, and prepares the same answer beside them. Only after it has matched the team enough times in a row can a lead let it answer that kind of request alone. If a request looks dangerous, it stops and calls a person.
 
 A customer asks for a price on a routine service and attaches a photo. The words are ordinary. The photo shows an alarm, and the engine has stopped. Asbuilt has permission to answer this kind of request, but it reads the photo, refuses, and alerts the safety team. That is the behaviour this project is built around.
