@@ -1,4 +1,7 @@
-<img src="public/brand/asbuilt-logo.svg" alt="Asbuilt" height="40">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="public/brand/asbuilt-logo-white.svg">
+  <img src="public/brand/asbuilt-logo.svg" alt="Asbuilt" height="40">
+</picture>
 
 # Asbuilt
 
