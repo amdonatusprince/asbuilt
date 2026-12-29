@@ -1,0 +1,17 @@
+node_modules/
+.mail/
+.data/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets: only the example is shared
+.env
+.env.*
+!.env.example
+
+.DS_Store
+.idea/
+.vscode/
