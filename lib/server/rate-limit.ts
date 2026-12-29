@@ -4,7 +4,7 @@ import { db } from "@/db";
 import { rateLimits } from "@/db/schema";
 import { UserError } from "./errors";
 
-/** Counts in Postgres, so the limit holds across several app instances. */
+/** Counts in the database, so the limit holds across several app instances. */
 export async function limit(key: string, max: number, windowSeconds: number) {
   const windowMs = windowSeconds * 1000;
   const windowStart = new Date(Math.floor(Date.now() / windowMs) * windowMs);
