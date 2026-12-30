@@ -33,7 +33,7 @@ export default async function Team({ searchParams }: { searchParams: Promise<Rec
   const lead = user.role === "lead";
   return (
     <Page>
-      <PageHeader title="Teams and people">{lead && teams.length > 0 && <TeamDialog people={people} />}</PageHeader>
+      <PageHeader title="Teams and people">{lead && <TeamDialog people={people} />}</PageHeader>
       <Section title="Teams">
         {teams.length ? (
           <List label="Teams">
@@ -56,7 +56,6 @@ export default async function Team({ searchParams }: { searchParams: Promise<Rec
         ) : (
           <Empty>
             <p className="max-w-prose text-pretty">{lead ? "Add the teams that handle customer requests, in your own words. Asbuilt learns how work moves between them." : "A lead engineer hasn't added teams yet."}</p>
-            {lead && <TeamDialog people={people} />}
           </Empty>
         )}
       </Section>
