@@ -398,7 +398,7 @@ Vercel's server sleeps between visits, so recovery starts in other ways: from th
 | Recipes, recordings, corrections and versions | Working. Tested with real Gemini |
 | Encryption for each company | Working |
 | Connecting apps | The app list works with a real Composio key. Connecting and reading were tested with a stand-in, not a real account |
-| Turso | Works with a local database file. Not yet tested with Turso's cloud |
+| Turso | Works with a local database file and with Turso's cloud. The full loop was tested on Turso with real Gemini on 30 December 2026 |
 | Hosting | Not deployed yet |
 | Changing connected apps, and starting work from their events | Not built |
 
